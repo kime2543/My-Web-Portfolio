@@ -4,8 +4,9 @@
   "description": "Backend API",
   "main": "server.js",
   "scripts": {
-    "start": "node dist/server.js",
-    "dev": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "postinstall": "node scripts/install-dist-deps.mjs"
   },
   "dependencies": {
     "cors": "^2.8.5",

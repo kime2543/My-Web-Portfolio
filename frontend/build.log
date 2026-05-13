@@ -1,0 +1,85 @@
+
+> my-project@0.1.0 build
+> next build
+
+▲ Next.js 16.2.0 (Turbopack)
+
+  Creating an optimized production build ...
+Turbopack build encountered 3 warnings:
+[next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./frontend/app/layout.tsx
+
+
+[next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./frontend/app/layout.tsx
+
+
+[next]/internal/font/google/playfair_display_a7419c5f.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&display=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/playfair_display_a7419c5f.module.css
+    [next]/internal/font/google/playfair_display_a7419c5f.js
+    ./frontend/app/layout.tsx
+
+
+
+> Build error occurred
+Error: Turbopack build failed with 3 errors:
+[next]/internal/font/google/geist_a7695b8e.module.css
+next/font: error:
+Failed to fetch `Geist` from Google Fonts.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./frontend/app/layout.tsx
+
+
+[next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: error:
+Failed to fetch `Geist Mono` from Google Fonts.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./frontend/app/layout.tsx
+
+
+[next]/internal/font/google/playfair_display_a7419c5f.module.css
+next/font: error:
+Failed to fetch `Playfair Display` from Google Fonts.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/playfair_display_a7419c5f.module.css
+    [next]/internal/font/google/playfair_display_a7419c5f.js
+    ./frontend/app/layout.tsx
+
+
+    at ignore-listed frames
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path C:\Users\KUMA_LAB\Downloads\KIMSEO\KIMSEO\KIMSEO\KIMSEO\KIMSEO\KIMSEO\frontend
+npm error workspace my-project@0.1.0
+npm error location C:\Users\KUMA_LAB\Downloads\KIMSEO\KIMSEO\KIMSEO\KIMSEO\KIMSEO\KIMSEO\frontend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c next build

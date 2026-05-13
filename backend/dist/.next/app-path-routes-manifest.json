@@ -2,6 +2,7 @@
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
   "/api/chat/route": "/api/chat",
+  "/api/status/route": "/api/status",
   "/inquiry/page": "/inquiry",
   "/page": "/",
   "/profile/page": "/profile",

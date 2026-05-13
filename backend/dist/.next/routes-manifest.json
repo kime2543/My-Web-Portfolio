@@ -57,6 +57,12 @@
       "namedRegex": "^/api/chat(?:/)?$"
     },
     {
+      "page": "/api/status",
+      "regex": "^/api/status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/status(?:/)?$"
+    },
+    {
       "page": "/inquiry",
       "regex": "^/inquiry(?:/)?$",
       "routeKeys": {},

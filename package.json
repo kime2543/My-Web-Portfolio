@@ -1,0 +1,12 @@
+{
+  "name": "kimseo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "node backend/server.js",
+    "postinstall": "npm --prefix frontend run build"
+  }
+}
